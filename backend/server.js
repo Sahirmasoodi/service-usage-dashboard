@@ -1,6 +1,8 @@
 import { createApp } from "./app.js";
 
-const port = Number(process.env.PORT || 3333);
-createApp().listen(port, () =>
-  console.log("Dashboard: http://localhost:" + port),
-);
+const app = createApp();
+const PORT = Number(process.env.PORT || 3333);
+
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Server running on port ${PORT}`);
+});
